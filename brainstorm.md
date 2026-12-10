@@ -57,6 +57,6 @@ Scoring: each candidate rated 1–5 per criterion (total /25). Length must be �
 
 Winner: **#11** (23/25) — "I move your oceans for free and you charge rent for a room with a view of me."
 
-Why it wins: the tide-pulling is the Moon's own concrete act (criterion 2, strongest), the rent-for-a-view twist is a fresh, quotable sting (3, 4), and no other entry is likely to pair orbital mechanics with real-estate pricing (5). It is unmistakably the Moon speaking (1), one line, 79 characters.
+Why it wins: the tide-pulling is the Moon's own concrete act (criterion 2, strongest), the rent-for-a-view twist is a fresh, quotable sting (3, 4), and no other entry is likely to pair orbital mechanics with real-estate pricing (5). It is unmistakably the Moon speaking (1), one line, 77 characters.
 
 Runner-up #6 (tidal locking / far side) is kept as a fallback if #11 fails a uniqueness check.
